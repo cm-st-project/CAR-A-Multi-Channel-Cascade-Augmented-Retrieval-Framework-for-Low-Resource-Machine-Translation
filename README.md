@@ -49,18 +49,7 @@ Evaluated on a held-out test set of ~620 Lakota–English pairs:
 | Retrieval-Only   | 12.7     | 43.0     | 0.92      |
 | CAR (Full)       | **15.0** | **46.1** | **0.93**  |
 
-## Citation
 
-If you use this work, please cite:
-
-```bibtex
-@inproceedings{jia2026car,
-  title={CAR: A Cascade-Augmented Retrieval System for Low-Resource Machine Translation},
-  author={Jia, Leqi},
-  booktitle={Proceedings of the 2026 Conference of the European Chapter of the Association for Computational Linguistics: System Demonstrations},
-  year={2026}
-}
-```
 
 ## Acknowledgements
 
